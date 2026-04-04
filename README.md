@@ -8,11 +8,14 @@ It was one of my early Arduino projects and helped me understand how hardware an
 
 🎥 Demo
 
-see "working demo.mp4"
+[![Watch Demo](setup%20trffic%20light.jpeg)](working%20demo.mp4)
+
+
 
 📸 Setup
 
-see "setup trffic light.jpeg"
+![Setup](setup%20trffic%20light.jpeg)
+![Components](compnents%20for%20traffic%20light.jpeg)
 
 
 ## 🧰 Components Used
